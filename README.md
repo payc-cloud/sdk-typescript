@@ -41,3 +41,7 @@ Los errores lanzan `PayCError` con code, status HTTP cuando existe y data si la 
 ## Desarrollo
 
 Ejecutá `npm ci` y `npm test` con Node.js 22 o superior. Las pruebas usan un servidor HTTP local. El directorio `src/generated` incluye los tipos y métodos generados para la API 3.2 de comercios e integradores PST.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 PayC.
